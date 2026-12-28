@@ -1,3 +1,4 @@
+![Raw image before processing](./assets/example_raw.png)
 # NucleusCounter
 A simple Python script that counts nuclei in microscopy images.
 
