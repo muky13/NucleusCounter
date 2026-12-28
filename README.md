@@ -1,4 +1,9 @@
-![Raw image before processing](./assets/example_raw.png)
+<p align="center">
+  <img src="./assets/example_raw.png" width="32%" alt="Raw image" />
+  <img src="./assets/example_prepared.png" width="32%" alt="Prepared and brightened image" />
+  <img src="./assets/example_count.png" width="32%" alt="Counted image" />
+</p>
+
 # NucleusCounter
 A simple Python script that counts nuclei in microscopy images.
 
